@@ -1,0 +1,2 @@
+# GameNation
+Accesibilidad de GameNation
